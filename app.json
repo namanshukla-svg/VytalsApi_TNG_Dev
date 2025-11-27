@@ -1,7 +1,7 @@
 
 {
   "id": "94136168-7ed0-4ab6-baa1-4371731a7887",
-  "name": "TNGApi",
+  "name": "Api",
   "publisher": "Trangile",
   "version": "2.0.0.15",
   "runtime": "10.0",
@@ -80,7 +80,7 @@
     },
     {
       "id": "f0e40fff-a0cb-4ed7-bb43-2fc72aedc5be",
-      "name": "TNGVYTL",
+      "name": "VYTALS",
       "version": "2.1.0.203",
       "publisher": "Trangile"
     }
