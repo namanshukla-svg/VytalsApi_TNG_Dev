@@ -2,7 +2,7 @@
 {
   "id": "94136168-7ed0-4ab6-baa1-4371731a7887",
   "name": "TNGApi",
-  "publisher": "TNG",
+  "publisher": "Trangile",
   "version": "2.0.0.15",
   "runtime": "10.0",
   "target": "Cloud",
@@ -81,7 +81,7 @@
     {
       "id": "f0e40fff-a0cb-4ed7-bb43-2fc72aedc5be",
       "name": "TNGVYTL",
-      "version": "2.1.0.6",
+      "version": "2.1.0.203",
       "publisher": "Trangile"
     }
   ],
