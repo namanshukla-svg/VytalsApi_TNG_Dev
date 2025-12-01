@@ -3,11 +3,11 @@
   "id": "94136168-7ed0-4ab6-baa1-4371731a7887",
   "name": "Api",
   "publisher": "Trangile",
-  "version": "2.0.0.15",
+  "version": "2.0.0.17",
   "runtime": "10.0",
   "target": "Cloud",
-  "application": "21.0.0.0",
-  "platform": "26.0.42141.0",
+ "platform": "1.0.0.0",
+  "application": "25.0.0.0",
   "resourceExposurePolicy": {
     "allowDebugging": true,
     "allowDownloadingSource": true,
@@ -81,7 +81,7 @@
     {
       "id": "f0e40fff-a0cb-4ed7-bb43-2fc72aedc5be",
       "name": "VYTALS",
-      "version": "2.1.0.203",
+      "version": "2.1.0.206",
       "publisher": "Trangile"
     }
   ],
